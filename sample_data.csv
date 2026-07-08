@@ -1,0 +1,8 @@
+Name,Email,Phone,Company,Status
+John Doe,john@example.com,555-1234,Acme Corp,Active
+Jane Smith,,555-5678,Tech Inc,Active
+Bob Johnson,bob@example.com,,Beta LLC,
+Alice Williams,alice@example.com,555-9999,Gamma Co,Active
+Charlie Brown,,,,Inactive
+David Lee,david@example.com,555-4444,Delta Corp,Active
+Eve Davis,eve@example.com,555-7777,,Active
