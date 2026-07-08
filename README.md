@@ -75,6 +75,42 @@ Column order: Row_Number | Empty_Fields | [ID fields] | [Other fields]
 
 Filename format: `{customer}_empty_{fields}_{timestamp}.csv`
 
+## Creating a Shortcut/Alias
+
+To run this script from anywhere without typing the full path, add an alias to your shell profile:
+
+### For Zsh (macOS default):
+```bash
+# Add to ~/.zshrc
+echo "alias find-empty='python3 $PWD/find_empty_values.py'" >> ~/.zshrc
+source ~/.zshrc
+```
+
+### For Bash:
+```bash
+# Add to ~/.bash_profile or ~/.bashrc
+echo "alias find-empty='python3 $PWD/find_empty_values.py'" >> ~/.bash_profile
+source ~/.bash_profile
+```
+
+### Usage after creating alias:
+```bash
+# Run from any directory
+cd /path/to/your/data
+find-empty yourfile.csv
+```
+
+### Alternative: Add to PATH
+You can also add the script directory to your PATH:
+```bash
+# Add to ~/.zshrc or ~/.bash_profile
+echo "export PATH=\"$PWD:\$PATH\"" >> ~/.zshrc
+source ~/.zshrc
+
+# Then run directly (script must be executable)
+find_empty_values.py yourfile.csv
+```
+
 ## Test File
 
 A sample test file (`sample_data.csv`) is included with various empty values for testing.
